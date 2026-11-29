@@ -39,3 +39,5 @@ consumables_forever.mp4 | - | YouTube 6b068554d8874a038cfc74b7 FAILED 2026-11-26
 druid_leveling.mp4 | - | YouTube 6b06855540e1d58d1206798d FAILED 2026-11-26 16:00 (daily limit); NOT on YouTube, errored post still in Buffer, awaiting user | 2026-11-27
 mount_costs.mp4 | TikTok 6b0a7a72cf6d91773007ce3e (2026-11-28 12:30 UK) | YouTube 6b0a7a73fe7140cdac97aad9 (2026-12-01 14:10 UK) | 2026-11-28
 paladin_leveling.mp4 | TikTok 6b0a7a73d089f54571949264 (2026-11-28 18:30 UK) | YouTube 6b0a7a74cf6d91773007cea5 (2026-12-01 16:45 UK) | 2026-11-28
+priest_leveling.mp4 | TikTok 6b0bcb756deb64435110e68a (2026-11-29 12:30 UK) | YouTube 6b0bcb77c2c05b6cf4d568bb (2026-12-02 14:45 UK) | 2026-11-29
+rep_argent_timbermaw.mp4 | TikTok 6b0bcb766deb64435110e6c7 (2026-11-29 18:30 UK) | YouTube 6b0bcb776deb64435110e738 (2026-12-02 17:20 UK) | 2026-11-29
