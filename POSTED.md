@@ -43,3 +43,5 @@ priest_leveling.mp4 | TikTok 6b0bcb756deb64435110e68a (2026-11-29 12:30 UK) | Yo
 rep_argent_timbermaw.mp4 | TikTok 6b0bcb766deb64435110e6c7 (2026-11-29 18:30 UK) | YouTube 6b0bcb776deb64435110e738 (2026-12-02 17:20 UK) | 2026-11-29
 rogue_leveling.mp4 | TikTok 6b0d1fac3e3c740122268bb2 (2026-11-30 12:30 UK) | YouTube 6b0d1fad3e3c740122268c5c (2026-12-03 15:05 UK) | 2026-11-30
 warrior_leveling.mp4 | TikTok 6b0d1facfdca5b489441344f (2026-11-30 18:30 UK) | YouTube 6b0d1fae3e3c740122268cc1 (2026-12-03 17:40 UK) | 2026-11-30
+world_buffs.mp4 | TikTok 6b0e6eddea667602cb962a46 (2026-12-01 12:30 UK) | YouTube 6b0e6ede10c83b182a9cf97f (2026-12-04 15:25 UK) | 2026-12-01
+first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f (2026-12-04 18:00 UK) | 2026-12-01 (backlog)
