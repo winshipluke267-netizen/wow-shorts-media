@@ -46,3 +46,5 @@ warrior_leveling.mp4 | TikTok 6b0d1facfdca5b489441344f (2026-11-30 18:30 UK) | Y
 world_buffs.mp4 | TikTok 6b0e6eddea667602cb962a46 (2026-12-01 12:30 UK) | YouTube 6b0e6ede10c83b182a9cf97f (2026-12-04 15:25 UK) | 2026-12-01
 first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f (2026-12-04 18:00 UK) | 2026-12-01 (backlog)
 hotfixes_dec1.mp4 | TikTok 6b0fea374a1d59ca57801046 (2026-12-02 12:30 UK) | YouTube 6b0fea3729a622a20f4c5dc0 (2026-12-02 12:30 UK) | 2026-12-02
+gnomeregan_quests.mp4 | - | YouTube 6b111120d3dcc50e95222090 (2026-12-06 13:25 UK) | 2026-12-03 (backlog)
+hall_of_thanes_quests.mp4 | - | YouTube 6b1111215b599d9ceab7970a (2026-12-06 16:25 UK) | 2026-12-03 (backlog)
