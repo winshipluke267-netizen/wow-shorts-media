@@ -3,16 +3,6 @@
 The daily task posts up to 3 per day from the top of this list through Buffer (see its prompt). After a video is posted, or if it is already on the channel, move its line to POSTED.md and delete it here.
 
 
-## herbalism_1_300.mp4
-- URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/herbalism_1_300.mp4
-- Title: Herbalism Leveling Guide | WoW Forever #Shorts
-- Description:
-```
-Level Herbalism in Wow Forever the best herbs to gather and the zones to farm at each step. Which profession should I do next? Comment below! Info via Wowhead
-
-#wowforever #worldofwarcraft #wow #herbalism #profession #wowclassic #mmorpg #gaming #Shorts
-```
-
 ## kroldok_quests.mp4
 - URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/kroldok_quests.mp4
 - Title: Kroldok Quests | WoW Forever #Shorts

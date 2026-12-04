@@ -48,3 +48,6 @@ first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f (2026-12-04 18:00 UK)
 hotfixes_dec1.mp4 | TikTok 6b0fea374a1d59ca57801046 (2026-12-02 12:30 UK) | YouTube 6b0fea3729a622a20f4c5dc0 (2026-12-02 12:30 UK) | 2026-12-02
 gnomeregan_quests.mp4 | - | YouTube 6b111120d3dcc50e95222090 (2026-12-06 13:25 UK) | 2026-12-03 (backlog)
 hall_of_thanes_quests.mp4 | - | YouTube 6b1111215b599d9ceab7970a (2026-12-06 16:25 UK) | 2026-12-03 (backlog)
+hotfixes_dec3.mp4 | TikTok 6b1263458bc82fb2c60f6633 (2026-12-04 12:30 UK) | YouTube 6b126345cdf2d3a04134de43 (2026-12-04 12:30 UK) | 2026-12-04
+first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f moved from 2026-12-04 18:00 to 2026-12-07 13:45 UK (patch video priority) | 2026-12-04
+herbalism_1_300.mp4 | - | YouTube 6b12634cd62958052293e35a | 2026-12-04 (backlog)
