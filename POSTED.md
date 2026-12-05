@@ -51,3 +51,5 @@ hall_of_thanes_quests.mp4 | - | YouTube 6b1111215b599d9ceab7970a (2026-12-06 16:
 hotfixes_dec3.mp4 | TikTok 6b1263458bc82fb2c60f6633 (2026-12-04 12:30 UK) | YouTube 6b126345cdf2d3a04134de43 (2026-12-04 12:30 UK) | 2026-12-04
 first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f moved from 2026-12-04 18:00 to 2026-12-07 13:45 UK (patch video priority) | 2026-12-04
 herbalism_1_300.mp4 | - | YouTube 6b12634cd62958052293e35a | 2026-12-04 (backlog)
+kroldok_quests.mp4 | - | YouTube 6b13b538791eaf0af25ccf2f (2026-12-08 14:05 UK) | 2026-12-05 (backlog)
+leatherworking_1_300.mp4 | - | YouTube 6b13b538440ea314296b613f (2026-12-08 17:05 UK) | 2026-12-05 (backlog)
