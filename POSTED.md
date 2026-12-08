@@ -59,3 +59,7 @@ first_aid_1_300.mp4 | - | YouTube 6b0e6eed10c83b182a9cfe8f moved to 2026-12-07 1
 herbalism_1_300.mp4 | - | YouTube 6b12634cd62958052293e35a moved to 2026-12-09 14:25 UK (patch video priority) | 2026-12-07
 lower_blackrock_spire_quests.mp4 | - | YouTube 6b165868171fd13e2f733969 (2026-12-10 14:45 UK) | 2026-12-07 (backlog)
 maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 (2026-12-10 17:45 UK) | 2026-12-07 (backlog)
+hotfixes_dec7.mp4 | TikTok 6b17a964a28b87b0a4220adb (2026-12-08 12:30 UK) | YouTube 6b17a96494f7f1d40f7a5f72 (2026-12-08 13:55 UK) | 2026-12-08
+gold_making.mp4 | TikTok 6b17a965eec48920d0f35335 (2026-12-08 18:30 UK) | YouTube 6b17a966e9a01f6c1caa4d0e (2026-12-11 18:05 UK) | 2026-12-08
+kroldok_quests.mp4 | - | YouTube 6b13b538791eaf0af25ccf2f moved to 2026-12-08 17:05 UK (patch video priority) | 2026-12-08
+leatherworking_1_300.mp4 | - | YouTube 6b13b538440ea314296b613f moved to 2026-12-11 15:05 UK (patch video priority) | 2026-12-08
