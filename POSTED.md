@@ -63,3 +63,9 @@ hotfixes_dec7.mp4 | TikTok 6b17a964a28b87b0a4220adb (2026-12-08 12:30 UK) | YouT
 gold_making.mp4 | TikTok 6b17a965eec48920d0f35335 (2026-12-08 18:30 UK) | YouTube 6b17a966e9a01f6c1caa4d0e (2026-12-11 18:05 UK) | 2026-12-08
 kroldok_quests.mp4 | - | YouTube 6b13b538791eaf0af25ccf2f moved to 2026-12-08 17:05 UK (patch video priority) | 2026-12-08
 leatherworking_1_300.mp4 | - | YouTube 6b13b538440ea314296b613f moved to 2026-12-11 15:05 UK (patch video priority) | 2026-12-08
+hotfixes_dec8.mp4 | TikTok 6b1a4bb1daef79825d82dbad (2026-12-10 12:30 UK) | YouTube 6b1a4bb0563a660e27a24166 (2026-12-10 14:40 UK) | 2026-12-10
+warlock_leveling.mp4 | TikTok 6b1a4bb1ea9a707d394b5e66 (2026-12-11 18:30 UK) | YouTube 6b1a4bb3eaf8fcd7acac9c46 (2026-12-13 18:45 UK) | 2026-12-10
+shaman_leveling.mp4 | TikTok 6b1a4a61ea9a707d394af586 (2026-12-10 18:30 UK) | YouTube 6b1a4bb3daef79825d82dbb0 (2026-12-13 15:45 UK) | 2026-12-10
+raid_bosses.mp4 | TikTok NOT POSTED (blocked, awaiting user) | YouTube 6b1a4bb2263843d08b46ea11 (2026-12-12 15:25 UK) | 2026-12-10
+lower_blackrock_spire_quests.mp4 | - | YouTube 6b165868171fd13e2f733969 moved to 2026-12-10 17:45 UK (patch video priority) | 2026-12-10
+maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 moved to 2026-12-12 18:25 UK (patch video priority) | 2026-12-10
