@@ -69,3 +69,7 @@ shaman_leveling.mp4 | TikTok 6b1a4a61ea9a707d394af586 (2026-12-10 18:30 UK) | Yo
 raid_bosses.mp4 | TikTok NOT POSTED (blocked, awaiting user) | YouTube 6b1a4bb2263843d08b46ea11 (2026-12-12 15:25 UK) | 2026-12-10
 lower_blackrock_spire_quests.mp4 | - | YouTube 6b165868171fd13e2f733969 moved to 2026-12-10 17:45 UK (patch video priority) | 2026-12-10
 maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 moved to 2026-12-12 18:25 UK (patch video priority) | 2026-12-10
+hotfixes_dec10.mp4 | TikTok 6b1b9dc9623bb2854050e6d6 (2026-12-11 12:30 UK) | YouTube 6b1b9dc9d26164b7b9efdeaa (2026-12-11 14:50 UK) | 2026-12-11
+leatherworking_1_300.mp4 | - | YouTube 6b13b538440ea314296b613f moved to 2026-12-11 18:00 UK (patch video priority) | 2026-12-11
+gold_making.mp4 | - | YouTube 6b17a966e9a01f6c1caa4d0e moved to 2026-12-14 16:00 UK (patch video priority) | 2026-12-11
+mining_1_300.mp4 | - | YouTube 6b1b9dcd04d05f6a7375b343 | 2026-12-11 (backlog)

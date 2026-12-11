@@ -3,16 +3,6 @@
 The daily task posts up to 3 per day from the top of this list through Buffer (see its prompt). After a video is posted, or if it is already on the channel, move its line to POSTED.md and delete it here.
 
 
-## mining_1_300.mp4
-- URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/mining_1_300.mp4
-- Title: Mining 1-300 Guide | WoW Forever #Shorts
-- Description:
-```
-Level Mining 1-300 in Wow Forever the best ores to mine and the zones to farm at each step. Which profession should I do next? Comment below! Info via Wowhead
-
-#wowforever #worldofwarcraft #wow #mining #profession #wowclassic #mmorpg #gaming #Shorts
-```
-
 ## ragefire_chasm_quests.mp4
 - URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/ragefire_chasm_quests.mp4
 - Title: Ragefire Chasm Quests | WoW Forever #Shorts
