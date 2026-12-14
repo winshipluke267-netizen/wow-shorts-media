@@ -85,3 +85,11 @@ mining_1_300.mp4 | - | YouTube 6b1b9dcd04d05f6a7375b343 moved to 2026-12-15 15:5
 maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 moved to 2026-12-15 19:15 UK (patch video priority) | 2026-12-13
 ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-16 16:05 UK (patch video priority) | 2026-12-13
 razorfen_downs_quests.mp4 | - | YouTube 6b1e422acc218f1d978c0cd5 (2026-12-16 19:30 UK) | 2026-12-13 (backlog)
+hotfixes_dec9.mp4 | TikTok 6b1f917b5f81751efe52fbf5 (2026-12-14 12:30 UK) | YouTube 6b1f917ccc218f1d97f091d0 (2026-12-14 15:35 UK) | 2026-12-14
+razorfen_downs_quests.mp4 | - | YouTube 6b1e422acc218f1d978c0cd5 moved to 2026-12-17 16:20 UK (patch video priority) | 2026-12-14
+ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-16 19:30 UK (patch video priority) | 2026-12-14
+maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 moved to 2026-12-16 16:05 UK (patch video priority) | 2026-12-14
+mining_1_300.mp4 | - | YouTube 6b1b9dcd04d05f6a7375b343 moved to 2026-12-15 19:15 UK (patch video priority) | 2026-12-14
+gold_making.mp4 | - | YouTube 6b17a966e9a01f6c1caa4d0e moved to 2026-12-15 15:50 UK (patch video priority) | 2026-12-14
+warlock_leveling.mp4 | - | YouTube 6b1a4bb3eaf8fcd7acac9c46 moved to 2026-12-14 19:00 UK (patch video priority) | 2026-12-14
+razorfen_kraul_quests.mp4 | - | YouTube 6b1f92b3bee0e9daae29299c (2026-12-17 19:45 UK) | 2026-12-14 (backlog)

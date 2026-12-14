@@ -3,16 +3,6 @@
 The daily task posts up to 3 per day from the top of this list through Buffer (see its prompt). After a video is posted, or if it is already on the channel, move its line to POSTED.md and delete it here.
 
 
-## razorfen_kraul_quests.mp4
-- URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/razorfen_kraul_quests.mp4
-- Title: Razorfen Kraul Quests | WoW Forever #Shorts
-- Description:
-```
-Every Razorfen Kraul quest in Wow Forever: how to get each one and which are faction locked. Which dungeon should I do next? Comment below! Info via Wowhead
-
-#wowforever #worldofwarcraft #wow #dungeon #quests #wowclassic #mmorpg #gaming #Shorts
-```
-
 ## ruins_of_lordaeron_quests.mp4
 - URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/ruins_of_lordaeron_quests.mp4
 - Title: Ruins of Lordaeron Quests | WoW Forever #Shorts
