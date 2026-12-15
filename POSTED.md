@@ -93,3 +93,4 @@ mining_1_300.mp4 | - | YouTube 6b1b9dcd04d05f6a7375b343 moved to 2026-12-15 19:1
 gold_making.mp4 | - | YouTube 6b17a966e9a01f6c1caa4d0e moved to 2026-12-15 15:50 UK (patch video priority) | 2026-12-14
 warlock_leveling.mp4 | - | YouTube 6b1a4bb3eaf8fcd7acac9c46 moved to 2026-12-14 19:00 UK (patch video priority) | 2026-12-14
 razorfen_kraul_quests.mp4 | - | YouTube 6b1f92b3bee0e9daae29299c (2026-12-17 19:45 UK) | 2026-12-14 (backlog)
+ruins_of_lordaeron_quests.mp4 | - | YouTube 6b20e32def0a7640d3d3ec9e (2026-12-18 16:40 UK) | 2026-12-15 (backlog)
