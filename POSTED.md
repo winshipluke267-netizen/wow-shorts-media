@@ -102,3 +102,11 @@ ruins_of_lordaeron_quests.mp4 | - | YouTube 6b20e32def0a7640d3d3ec9e moved to 20
 gold_making.mp4 | - | YouTube 6b17a966e9a01f6c1caa4d0e FAILED 2026-12-15 15:50 (daily limit); NOT on YouTube, errored post still in Buffer, awaiting user | 2026-12-16
 scarlet_monastery_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50211 (2026-12-22 21:00 UK) | 2026-12-16 (backlog)
 scholomance_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50213 (2026-12-23 21:15 UK) | 2026-12-16 (backlog)
+hotfixes_dec16.mp4 | TikTok 6b2386badf101201b0dc598e (2026-12-17 12:30 UK) | YouTube 6b2386c87f34d5a51fe01855 (2026-12-17 19:45 UK) | 2026-12-17
+razorfen_kraul_quests.mp4 | - | YouTube 6b1f92b3bee0e9daae29299c moved to 2026-12-18 20:00 UK (patch video priority) | 2026-12-17
+ruins_of_lordaeron_quests.mp4 | - | YouTube 6b20e32def0a7640d3d3ec9e moved to 2026-12-19 20:15 UK (patch video priority) | 2026-12-17
+maraudon_quests.mp4 | - | YouTube 6b165868a5bed0ae3e46c227 moved to 2026-12-20 20:30 UK (patch video priority) | 2026-12-17
+ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-21 20:45 UK (patch video priority) | 2026-12-17
+razorfen_downs_quests.mp4 | - | YouTube 6b1e422acc218f1d978c0cd5 moved to 2026-12-22 21:00 UK (patch video priority) | 2026-12-17
+scarlet_monastery_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50211 moved to 2026-12-23 21:15 UK (patch video priority) | 2026-12-17
+scholomance_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50213 moved to 2026-12-24 21:30 UK (patch video priority) | 2026-12-17
