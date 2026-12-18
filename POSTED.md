@@ -110,3 +110,4 @@ ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-1
 razorfen_downs_quests.mp4 | - | YouTube 6b1e422acc218f1d978c0cd5 moved to 2026-12-22 21:00 UK (patch video priority) | 2026-12-17
 scarlet_monastery_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50211 moved to 2026-12-23 21:15 UK (patch video priority) | 2026-12-17
 scholomance_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50213 moved to 2026-12-24 21:30 UK (patch video priority) | 2026-12-17
+shadowfang_keep_quests.mp4 | - | YouTube 6b24d67d93eccca857ba0a78 (2026-12-25 21:45 UK) | 2026-12-18 (backlog)
