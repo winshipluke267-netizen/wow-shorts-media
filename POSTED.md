@@ -113,3 +113,4 @@ scholomance_quests.mp4 | - | YouTube 6b2235ab3bd148c2c9b50213 moved to 2026-12-2
 shadowfang_keep_quests.mp4 | - | YouTube 6b24d67d93eccca857ba0a78 (2026-12-25 21:45 UK) | 2026-12-18 (backlog)
 professions_overview.mp4 | TikTok 6b257aec582f23ac1bfc528d (2026-12-18 19:00 UK) | YouTube not scheduled (8 already queued, limit) | 2026-12-18
 blackmaw_hold_quests.mp4 | TikTok 6b257aec81f4f96425dfbfb0 (2026-12-19 12:30 UK) | YouTube not scheduled (8 already queued, limit) | 2026-12-18
+skinning_1_300.mp4 | - | YouTube 6b27797cc7a6e541bd172b65 (2026-12-26 22:00 UK) | 2026-12-20 (backlog)
