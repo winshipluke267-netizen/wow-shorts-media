@@ -114,3 +114,6 @@ shadowfang_keep_quests.mp4 | - | YouTube 6b24d67d93eccca857ba0a78 (2026-12-25 21
 professions_overview.mp4 | TikTok 6b257aec582f23ac1bfc528d (2026-12-18 19:00 UK) | YouTube not scheduled (8 already queued, limit) | 2026-12-18
 blackmaw_hold_quests.mp4 | TikTok 6b257aec81f4f96425dfbfb0 (2026-12-19 12:30 UK) | YouTube not scheduled (8 already queued, limit) | 2026-12-18
 skinning_1_300.mp4 | - | YouTube 6b27797cc7a6e541bd172b65 (2026-12-26 22:00 UK) | 2026-12-20 (backlog)
+hotfixes_dec17.mp4 | TikTok 6b28cba91ade8fa540effade (2026-12-21 12:30 UK) | YouTube 6b28cba80a2e7b2b42c62eaa (2026-12-21 20:45 UK, patch priority) | 2026-12-21
+ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-22 20:45 UK (patch video priority); downs Dec 23, scarlet Dec 24, scholomance Dec 25, shadowfang Dec 26, skinning Dec 27 | 2026-12-21
+stockade_quests.mp4 | - | YouTube 6b28cbb769ca630ae27c8521 (2026-12-28 22:15 UK) | 2026-12-21 (backlog)
