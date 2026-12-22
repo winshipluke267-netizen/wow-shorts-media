@@ -117,3 +117,5 @@ skinning_1_300.mp4 | - | YouTube 6b27797cc7a6e541bd172b65 (2026-12-26 22:00 UK) 
 hotfixes_dec17.mp4 | TikTok 6b28cba91ade8fa540effade (2026-12-21 12:30 UK) | YouTube 6b28cba80a2e7b2b42c62eaa (2026-12-21 20:45 UK, patch priority) | 2026-12-21
 ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-22 20:45 UK (patch video priority); downs Dec 23, scarlet Dec 24, scholomance Dec 25, shadowfang Dec 26, skinning Dec 27 | 2026-12-21
 stockade_quests.mp4 | - | YouTube 6b28cbb769ca630ae27c8521 (2026-12-28 22:15 UK) | 2026-12-21 (backlog)
+hotfixes_dec18.mp4 | TikTok 6b2a1d3db73269c5662abf21 (2026-12-22 12:30 UK) | YouTube 6b2a1d64b3b57be55d261faf (2026-12-22 21:00 UK, patch priority) | 2026-12-22
+ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-23 21:15 UK (patch video priority); downs Dec 24, scarlet Dec 25, scholomance Dec 26, shadowfang Dec 27, skinning Dec 28, stockade Dec 29 | 2026-12-22
