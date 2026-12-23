@@ -119,3 +119,4 @@ ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-1
 stockade_quests.mp4 | - | YouTube 6b28cbb769ca630ae27c8521 (2026-12-28 22:15 UK) | 2026-12-21 (backlog)
 hotfixes_dec18.mp4 | TikTok 6b2a1d3db73269c5662abf21 (2026-12-22 12:30 UK) | YouTube 6b2a1d64b3b57be55d261faf (2026-12-22 21:00 UK, patch priority) | 2026-12-22
 ragefire_chasm_quests.mp4 | - | YouTube 6b1cef946424bceeb200a0ff moved to 2026-12-23 21:15 UK (patch video priority); downs Dec 24, scarlet Dec 25, scholomance Dec 26, shadowfang Dec 27, skinning Dec 28, stockade Dec 29 | 2026-12-22
+stratholme_live_quests.mp4 | - | YouTube 6b2b6e140e2d6912ecdc71e4 (2026-12-30 23:00 UK) | 2026-12-23 (backlog)
