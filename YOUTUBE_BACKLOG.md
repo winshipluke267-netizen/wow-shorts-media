@@ -4,16 +4,6 @@ The daily task posts up to 3 per day from the top of this list through Buffer (s
 
 
 
-## sunken_temple_quests.mp4
-- URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/sunken_temple_quests.mp4
-- Title: Sunken Temple Quests | WoW Forever #Shorts
-- Description:
-```
-Every Sunken Temple quest in Wow Forever: how to get each one and which are faction locked. Which dungeon should I do next? Comment below! Info via Wowhead
-
-#wowforever #worldofwarcraft #wow #dungeon #quests #wowclassic #mmorpg #gaming #Shorts
-```
-
 ## tailoring_1_300.mp4
 - URL: https://raw.githubusercontent.com/winshipluke267-netizen/wow-shorts-media/main/videos/tailoring_1_300.mp4
 - Title: Tailoring 1-300 Guide | WoW Forever #Shorts
